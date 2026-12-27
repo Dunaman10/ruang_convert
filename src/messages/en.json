@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Ruang Convert: free audio/video to SRT subtitles",
+    "description": "Turn audio or video into SRT subtitles right in your browser. Free, no login, no upload."
+  },
+  "nav": { "about": "How it works", "language": "Display language", "theme": "Toggle theme" },
+  "hero": {
+    "title": "Turn audio/video into SRT subtitles.",
+    "subtitle": "Free, no upload, private. Everything runs on your device."
+  },
+  "dropzone": {
+    "title": "Drop a file here, or click to choose one",
+    "hint": "WAV, MP3, M4A, OGG, FLAC, MP4, MOV, WEBM, MKV. Up to 2 GB or 3 hours.",
+    "selected": "Selected file: {name} ({size} MB)",
+    "change": "Click or drop another file to replace it"
+  },
+  "options": {
+    "mode": "Model mode",
+    "language": "Audio language",
+    "languageHint": "The language spoken in the file, not the display language.",
+    "maxChars": "Characters per line",
+    "recommended": "recommended",
+    "size": "about {mb} MB download",
+    "needsWebgpu": "needs WebGPU (desktop Chrome/Edge)",
+    "noWebgpu": "This browser has no WebGPU, so processing is slower. Fast mode is recommended.",
+    "start": "Create subtitles",
+    "modes": {
+      "fast": "⚡ Fast (whisper-base)",
+      "balanced": "⚖️ Balanced (whisper-small)",
+      "accurate": "🎯 Accurate (whisper-large-v3-turbo)"
+    }
+  },
+  "progress": {
+    "loading_model": "Preparing model",
+    "decoding": "Reading audio",
+    "transcribing": "Transcribing",
+    "downloaded": "{loaded} of {total} MB",
+    "eta": "About {time} left",
+    "keepOpen": "Keep this tab open while it works.",
+    "cancel": "Cancel",
+    "cancelled": "Cancelled."
+  },
+  "errors": {
+    "title": "That did not work",
+    "tooLarge": "The file is larger than 2 GB.",
+    "tooLong": "The file is longer than 3 hours.",
+    "unsupported": "This file format or codec cannot be read.",
+    "noAudio": "This file has no audio.",
+    "noSpeech": "No speech was detected.",
+    "model": "The model failed to load. Check your connection, or try a lighter mode.",
+    "transcribe": "Transcription failed. Try a lighter mode."
+  },
+  "preview": {
+    "title": "Preview",
+    "unplayable": "Your browser cannot play this format, but you can still edit and download the subtitles.",
+    "noMedia": "The original file was not saved. You can still edit and download the subtitles."
+  },
+  "editor": {
+    "title": "Edit subtitles ({count} cues)",
+    "start": "Start",
+    "end": "End",
+    "text": "Text",
+    "jump": "Jump to cue {n}",
+    "merge": "Merge with next",
+    "split": "Split",
+    "delete": "Delete"
+  },
+  "download": { "srt": "Download .srt", "vtt": "Download .vtt", "txt": "Download .txt", "copy": "Copy text", "copied": "Copied", "reset": "New file" },
+  "about": {
+    "title": "How it works, privacy and FAQ",
+    "back": "Back",
+    "howTitle": "How it works",
+    "how": "The audio is read from your file and turned into text by a Whisper model running in your browser (WebGPU or WebAssembly).",
+    "privacyTitle": "Privacy",
+    "privacy": "Your file is never uploaded. Only the app and the model are downloaded, from Hugging Face and the jsDelivr CDN. Your latest result is stored in this browser until you press New file.",
+    "faq": {
+      "q1": "Why is the first run slow?",
+      "a1": "The model is downloaded once (tens to hundreds of MB) and then cached by your browser.",
+      "q2": "Does it work offline?",
+      "a2": "Yes, once the app and the model for your chosen mode are cached.",
+      "q3": "Is the result always correct?",
+      "a3": "No. Review and edit it, especially names, jargon and noisy audio.",
+      "q4": "Is it free?",
+      "a4": "Yes. No login, no quota."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Ruang Convert: audio/video ke subtitle SRT, gratis",
+    "description": "Ubah audio atau video jadi subtitle SRT langsung di browser. Gratis, tanpa login, tanpa upload."
+  },
+  "nav": { "about": "Cara kerja", "language": "Bahasa tampilan", "theme": "Ganti tema" },
+  "hero": {
+    "title": "Ubah audio/video jadi subtitle SRT.",
+    "subtitle": "Gratis, tanpa upload, privat. Semua diproses di perangkat Anda."
+  },
+  "dropzone": {
+    "title": "Tarik file ke sini, atau klik untuk memilih",
+    "hint": "WAV, MP3, M4A, OGG, FLAC, MP4, MOV, WEBM, MKV. Maksimal 2 GB atau 3 jam.",
+    "selected": "File terpilih: {name} ({size} MB)",
+    "change": "Klik atau tarik file lain untuk mengganti"
+  },
+  "options": {
+    "mode": "Mode model",
+    "language": "Bahasa audio",
+    "languageHint": "Bahasa yang diucapkan di file, bukan bahasa tampilan.",
+    "maxChars": "Karakter per baris",
+    "recommended": "disarankan",
+    "size": "unduhan ±{mb} MB",
+    "needsWebgpu": "butuh WebGPU (Chrome/Edge desktop)",
+    "noWebgpu": "Browser ini tidak mendukung WebGPU, jadi prosesnya lebih lambat. Mode Cepat disarankan.",
+    "start": "Buat subtitle",
+    "modes": {
+      "fast": "⚡ Cepat (whisper-base)",
+      "balanced": "⚖️ Seimbang (whisper-small)",
+      "accurate": "🎯 Akurat (whisper-large-v3-turbo)"
+    }
+  },
+  "progress": {
+    "loading_model": "Menyiapkan model",
+    "decoding": "Membaca audio",
+    "transcribing": "Mentranskripsi",
+    "downloaded": "{loaded} dari {total} MB",
+    "eta": "Sisa sekitar {time}",
+    "keepOpen": "Biarkan tab ini tetap terbuka selama proses.",
+    "cancel": "Batal",
+    "cancelled": "Proses dibatalkan."
+  },
+  "errors": {
+    "title": "Tidak berhasil",
+    "tooLarge": "File lebih besar dari 2 GB.",
+    "tooLong": "Durasi file lebih dari 3 jam.",
+    "unsupported": "Format atau codec file ini tidak bisa dibaca.",
+    "noAudio": "File ini tidak punya audio.",
+    "noSpeech": "Tidak ada ucapan yang terdeteksi.",
+    "model": "Model gagal dimuat. Periksa koneksi internet, atau coba mode yang lebih ringan.",
+    "transcribe": "Transkripsi gagal. Coba mode yang lebih ringan."
+  },
+  "preview": {
+    "title": "Pratinjau",
+    "unplayable": "Browser tidak bisa memutar format ini, tetapi subtitle tetap bisa diedit dan diunduh.",
+    "noMedia": "File asli tidak tersimpan. Subtitle tetap bisa diedit dan diunduh."
+  },
+  "editor": {
+    "title": "Edit subtitle ({count} baris)",
+    "start": "Mulai",
+    "end": "Selesai",
+    "text": "Teks",
+    "jump": "Lompat ke baris {n}",
+    "merge": "Gabung dengan berikutnya",
+    "split": "Pisah",
+    "delete": "Hapus"
+  },
+  "download": { "srt": "Unduh .srt", "vtt": "Unduh .vtt", "txt": "Unduh .txt", "copy": "Salin teks", "copied": "Tersalin", "reset": "File baru" },
+  "about": {
+    "title": "Cara kerja, privasi, dan FAQ",
+    "back": "Kembali",
+    "howTitle": "Cara kerja",
+    "how": "Audio diambil dari file Anda, lalu diubah jadi teks oleh model Whisper yang berjalan di browser (WebGPU atau WebAssembly).",
+    "privacyTitle": "Privasi",
+    "privacy": "File Anda tidak pernah diunggah. Yang diunduh hanyalah aplikasi dan model, dari Hugging Face serta CDN jsDelivr. Hasil terakhir disimpan di browser ini sampai Anda menekan File baru.",
+    "faq": {
+      "q1": "Kenapa pertama kali lama?",
+      "a1": "Model harus diunduh sekali (puluhan sampai ratusan MB), lalu disimpan di cache browser.",
+      "q2": "Bisa dipakai offline?",
+      "a2": "Bisa, setelah aplikasi dan model mode yang dipakai tersimpan di cache.",
+      "q3": "Apakah hasilnya selalu benar?",
+      "a3": "Tidak. Periksa dan edit hasilnya, terutama nama orang, istilah, dan audio yang bising.",
+      "q4": "Apakah gratis?",
+      "a4": "Ya. Tanpa login, tanpa kuota."
+    }
+  }
+}
