@@ -8,7 +8,7 @@ Whisper runs in a Web Worker through [Transformers.js](https://huggingface.co/do
 
 ## Development
 
-Needs Node.js 20.9 or newer.
+Needs Node.js 24.
 
 ```sh
 npm install
